@@ -1,0 +1,5 @@
+토끼/고양이 몹 완전 비활성화 패치 (클라 강제 가드)
+- index.html에 DISABLE_RABBIT_CAT=true 플래그 추가
+- MAP_MOBS의 rabbits/cats 수를 0으로 강제
+- spawnCats/spawnRabbits/updateCats/updateRabbits/drawCat/drawRabbit에 조기 return 가드 추가
+결과: 어떤 맵에서도 토끼/고양이 스폰/업데이트/렌더가 절대 실행되지 않습니다.
